@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="94 102 118 118">
+  <title>Rajeev Traders</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1=".9" x2=".87" y2=".1">
+      <stop stop-color="#930e40"/><stop offset=".22" stop-color="#702024"/>
+      <stop offset=".46" stop-color="#bc643c"/><stop offset=".65" stop-color="#ffd9a3"/>
+      <stop offset=".83" stop-color="#eea460"/><stop offset="1" stop-color="#ffdfa9"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1=".7" x2="1" y2=".35">
+      <stop stop-color="#461629"/><stop offset=".22" stop-color="#a6533e"/>
+      <stop offset=".54" stop-color="#d98d60"/><stop offset="1" stop-color="#ffcd8e"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".26" y2="1">
+      <stop stop-color="#ffefca"/><stop offset=".5" stop-color="#e49a6a"/>
+      <stop offset=".84" stop-color="#843136"/><stop offset="1" stop-color="#321024"/>
+    </linearGradient>
+    <linearGradient id="steel" x2=".92" y2="0">
+      <stop stop-color="#441729"/><stop offset=".45" stop-color="#435966"/>
+      <stop offset=".82" stop-color="#ffe2c1"/><stop offset="1" stop-color="#ffbd79"/>
+    </linearGradient>
+  </defs>
+  <circle cx="153" cy="161" r="59" fill="#0d0414"/>
+  <path fill="url(#steel)" d="M190 131C216 165 190 219 139 202C176 209 201 174 190 131Z"/>
+  <path fill="url(#rim)" stroke="url(#edge)" stroke-width="1.4" d="M129 201C89 179 102 118 149 118H164C210 118 210 182 169 193L162 184C193 176 194 129 164 129H148C111 129 102 178 129 201Z"/>
+  <path fill="#601d23" d="M136 205C115 194 110 169 122 146H127C116 170 121 192 136 205Z"/>
+  <path fill="url(#face)" stroke="url(#edge)" stroke-width="1.3" d="M121 138H164C190 138 185 175 158 176L152 166H159C172 166 177 147 163 147H121Z"/>
+  <path fill="#6b292c" d="M122 148H162Q174 148 169 158Q171 151 160 151H122Z"/>
+  <path fill="url(#face)" stroke="url(#edge)" stroke-width="1.2" d="M131 151H143V170Q143 196 168 196C148 202 131 190 131 171Z"/>
+  <path fill="#fff1cc" d="M122 138H165L126 140V146H122Z"/>
+</svg>
