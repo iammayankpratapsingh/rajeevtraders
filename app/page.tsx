@@ -46,7 +46,7 @@ function Showcase() {
   return <div className="showcase" onKeyDown={e => e.key === 'Escape' && select(null)}
     onBlur={e => { if (!e.currentTarget.contains(e.relatedTarget)) select(null); }}>
     <Image src={materials} alt="ACC, mycem and Bangur cement bags beside a bundle of Sidhbali TMT steel bars" preload sizes="(max-width: 760px) 90vw, 52vw"/>
-    <a className="dealer" href={whatsapp('ACC Cement')} aria-label="ACC Authorized Dealer — enquire on WhatsApp">
+    <a className="dealer" href={whatsapp('ACC Cement')} aria-label="Authorized Dealer ACC — enquire on WhatsApp">
       <svg viewBox="0 0 120 120" aria-hidden="true">
         <defs>
           <path id="seal-top" d="M 18 60 A 42 42 0 0 1 102 60"/>

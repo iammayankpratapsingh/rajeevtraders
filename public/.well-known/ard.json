@@ -1,0 +1,16 @@
+{
+  "specVersion": "0.91",
+  "entries": [
+    {
+      "identifier": "urn:air:rajeevtraders.in:request-quote",
+      "displayName": "Prepare a quote request for Rajeev Traders",
+      "type": "text/markdown; profile=\"urn:air:agent-skills\"",
+      "url": "https://rajeevtraders.in/request-quote/SKILL.md",
+      "representativeQueries": [
+        "Which cement and TMT bar brands does Rajeev Traders sell in Dhampur?",
+        "How can I request current rates from Rajeev Traders?",
+        "What details should I include when asking for a TMT bar quote?"
+      ]
+    }
+  ]
+}

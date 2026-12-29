@@ -139,7 +139,7 @@ article .button{grid-column:1/-1;justify-self:start}
 .questions summary::after{content:"+";color:var(--blue);font-size:24px}
 .questions details[open] summary::after{content:"−"}
 .questions p{max-width:64ch;margin-bottom:24px}
-.questions a:hover{text-decoration:underline}
+.questions p a,.questions a:hover{text-decoration:underline;text-underline-offset:.16em}
 .questions [lang=hi] *{letter-spacing:normal;line-height:1.7}
 .routes{display:flex;flex-wrap:wrap;gap:16px 24px;margin-bottom:26px}
 .routes a{display:inline-flex;align-items:center;gap:4px;font-weight:700}
